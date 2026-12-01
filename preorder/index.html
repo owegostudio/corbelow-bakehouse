@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pre-order | Corbelow Bakehouse</title>
+    <meta name="description" content="Pre-order bread, pastries, cakes and coffee from Corbelow Bakehouse online, and collect them the next morning.">
+    <link rel="icon" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/app.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+    <header>
+        <a href="#"><img src="images/logo.svg" alt="Corbelow Bakehouse pre-order" width="64" height="64"></a>
+        <a class="basket-link" href="#basket">Basket (<span id="basket-count">0</span>)</a>
+    </header>
+    <main class="app">
+        <section class="shop">
+            <h1>Pre-order for collection</h1>
+            <noscript><p>This shop needs JavaScript. You can also order by phone on 01632 960123.</p></noscript>
+            <p>Order by 4pm and collect your bakes from 8am the next morning.</p>
+            <h2>Today's bakes</h2>
+            <div class="filters">
+                <button type="button" data-category="all" aria-pressed="true">All</button>
+                <button type="button" data-category="bread" aria-pressed="false">Bread</button>
+                <button type="button" data-category="pastries" aria-pressed="false">Pastries</button>
+                <button type="button" data-category="cakes" aria-pressed="false">Cakes</button>
+                <button type="button" data-category="drinks" aria-pressed="false">Drinks</button>
+            </div>
+            <p id="status" aria-live="polite"></p>
+            <div id="products" class="menu-grid"></div>
+        </section>
+        <aside class="basket" id="basket">
+            <h2>Your basket</h2>
+            <ul id="basket-lines"></ul>
+            <p class="basket-empty">Your basket is empty. Add something tasty!</p>
+            <p class="basket-total" aria-live="polite">Total: <strong id="basket-total">£0.00</strong></p>
+            <button type="button" id="checkout-button">Checkout</button>
+        </aside>
+    </main>
+    <dialog id="checkout">
+        <form id="checkout-form" novalidate>
+            <h2>Checkout</h2>
+            <p class="order-summary"></p>
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <p class="error" id="name-error"></p>
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error"></p>
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required pattern="[0-9 ]{10,13}" aria-describedby="phone-error">
+            <p class="error" id="phone-error"></p>
+            <label for="time">Collection time</label>
+            <select id="time" name="time" required aria-describedby="time-error">
+                <option value="">Choose a time</option>
+                <option>8am</option>
+                <option>9am</option>
+                <option>10am</option>
+                <option>11am</option>
+                <option>12 noon</option>
+            </select>
+            <p class="error" id="time-error"></p>
+            <div class="actions">
+                <button type="submit">Place pre-order</button>
+                <button type="button" class="secondary" id="cancel">Cancel</button>
+            </div>
+        </form>
+        <div id="confirmation" hidden>
+            <h2>Order placed</h2>
+            <p class="confirmation-text"></p>
+            <form method="dialog">
+                <button>Done</button>
+            </form>
+        </div>
+    </dialog>
+    <footer>
+        <address>Corbelow Bakehouse, 12 Mill Lane, Corbelow. <a href="tel:+441632960123">01632 960123</a></address>
+        <p><small>&copy; Corbelow Bakehouse. All rights reserved.</small></p>
+    </footer>
+</body>
+</html>

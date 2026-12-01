@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corbelow Bakehouse | Fresh bread and coffee in Corbelow</title>
+    <meta name="description" content="Corbelow Bakehouse bakes sourdough, pastries and cakes every morning on Mill Lane, and serves good coffee all day.">
+    <link rel="icon" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/site.js"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="images/logo.svg" alt="Corbelow Bakehouse home" width="64" height="64"></a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="visit.html">Visit us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Fresh bread, baked before sunrise</h1>
+            <p>We bake bread, pastries and cakes every morning in our kitchen on Mill Lane, and serve good coffee all day.</p>
+            <picture>
+                <source srcset="images/hero-800.webp 800w, images/hero.webp 1600w" sizes="(min-width: 70rem) 70rem, 100vw" type="image/webp">
+                <img src="images/hero.jpg" srcset="images/hero-800.jpg 800w, images/hero.jpg 1600w" sizes="(min-width: 70rem) 70rem, 100vw" alt="Freshly baked sourdough, baguette, croissant and cinnamon bun on the counter" width="1600" height="600">
+            </picture>
+        </section>
+        <section>
+            <h2>Why Corbelow?</h2>
+            <p>Our sourdough is proved slowly for <strong>a full day</strong>, so it's lighter, tastier and easier to digest. Everything is made <em>by hand</em>, using flour from a mill just twelve miles away.</p>
+        </section>
+        <section>
+            <h2>This week's favourites</h2>
+            <p>Fresh out of the oven, and our customers' top picks.</p>
+            <div class="cards">
+                <article>
+                    <span class="badge">Fresh today</span>
+                    <picture>
+                        <source srcset="images/croissant.webp" type="image/webp">
+                        <img src="images/croissant.jpg" alt="A golden butter croissant" width="800" height="600" loading="lazy">
+                    </picture>
+                    <h3>Butter Croissant</h3>
+                    <p>Flaky layers made with real butter.</p>
+                    <p class="price">£2.40</p>
+                </article>
+                <article>
+                    <picture>
+                        <source srcset="images/cinnamon-bun.webp" type="image/webp">
+                        <img src="images/cinnamon-bun.jpg" alt="A glazed cinnamon bun" width="800" height="600" loading="lazy">
+                    </picture>
+                    <h3>Cinnamon Bun</h3>
+                    <p>Soft dough rolled with cinnamon sugar and glazed.</p>
+                    <p class="price">£3.20</p>
+                </article>
+                <article>
+                    <picture>
+                        <source srcset="images/sourdough.webp" type="image/webp">
+                        <img src="images/sourdough.jpg" alt="A round sourdough loaf with a scored crust" width="800" height="600" loading="lazy">
+                    </picture>
+                    <h3>Corbelow Sourdough</h3>
+                    <p>Our signature white sourdough, slow-proved for 24 hours.</p>
+                    <p class="price">£4.50</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <address>Corbelow Bakehouse, 12 Mill Lane, Corbelow. <a href="tel:+441632960123">01632 960123</a></address>
+        <p><small>&copy; Corbelow Bakehouse. All rights reserved.</small></p>
+    </footer>
+</body>
+</html>
