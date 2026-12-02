@@ -325,6 +325,9 @@ dialog {
 
 .visit-layout {
     display: grid;
+    grid-template-areas:
+        "hours"
+        "steps";
     gap: 2rem;
 }
 
